@@ -1,4 +1,4 @@
-FROM alpine/git:v2.36.1
+FROM alpine/git:v2.56.1
 
 LABEL "name"="commit-changes"
 LABEL "maintainer"="Geir Gåsodden <geir.gasodden@pythonia.no>"
